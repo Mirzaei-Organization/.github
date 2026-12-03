@@ -1,26 +1,40 @@
+## Summary
 
-## Pull Request Description
+<!-- Explain what this PR changes and why. -->
 
-### What does this PR do?
-Describe the changes.
+## Related Issue
 
-### Related Issue
 Closes #
 
-### Change Type
+## Change type
+
 - [ ] Feature
-- [ ] Bug Fix
+- [ ] Bug fix
 - [ ] Refactoring
 - [ ] Documentation
+- [ ] Tests
+- [ ] Build / CI / maintenance
 - [ ] Hotfix
 
-### Testing
-- [ ] Tested locally
-- [ ] Unit tests passed
-- [ ] No existing functionality broken
+## Implementation details
 
-### Checklist
-- [ ] Code follows project standards
-- [ ] No sensitive information included
-- [ ] Documentation updated if needed
-- [ ] Ready for Code Review
+<!-- Mention important technical decisions, migrations, configuration changes, etc. -->
+
+## Testing
+
+- [ ] Tested locally
+- [ ] Relevant automated tests pass
+- [ ] No known regression introduced
+- [ ] CI checks pass
+
+Test steps / results:
+
+<!-- Provide commands, scenarios, or evidence. Do not include secrets or personal data. -->
+
+## Reviewer checklist
+
+- [ ] The change matches the stated purpose
+- [ ] Code is understandable and maintainable
+- [ ] Security and sensitive-data implications were considered
+- [ ] Documentation was updated where needed
+- [ ] No unrelated files or changes are included
